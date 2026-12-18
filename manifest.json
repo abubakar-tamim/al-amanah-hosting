@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "আল-আমানাহ পরিষদ বাংলাদেশ",
+  "short_name": "আল-আমানাহ",
+  "description": "ভ্রাতৃত্ব, বন্ধন, ঐক্য • ডিজিটাল সঞ্চয় ও কল্যাণ পোর্টাল",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#043927",
+  "theme_color": "#043927",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
